@@ -14,8 +14,8 @@ Features Discord and Google Drive integration.
 6. Using the Google Cloud Console, create a new project, set up OAuth 2.0, and obtain the `credentials.json` file. Place that file in the same folder as the .exe file. Also enable the Google Drive API feature.
 7. Create a folder in the Google Drive account associated with the Google Cloud API and use the ID from the URL as the `FolderId` in the `appsettings.json` file. They are around 33 characters and can include some non-alphanumeric symbols.
 8. Create your Discord bot and feed the token into the configuration.
-9. Run the program and fix any issues you run into. Your browser may have to open to authorize Git and OAuth 2.0. This is normal!
-10. In your Unity project, include a BuildAssetBundles script and implement a function named BuildFromCommandLine. Go [here](https://github.com/ThePlagueSpreads/GaryBotBuildSystem/blob/main/BuildAssetBundles_EXAMPLE.md) for an example of how to create this script.
+9. In your Unity project, include a BuildAssetBundles script and implement a function named BuildFromCommandLine. Go [here](https://github.com/ThePlagueSpreads/GaryBotBuildSystem/blob/main/BuildAssetBundles_EXAMPLE.md) for an example of how to create this script.
+10. Run the program and fix any issues you run into. Your browser may have to open to authorize Git and OAuth 2.0. This is normal!
 
 ## Limitations
 - Does not support other configurations for mods (e.g. only one repo with no assets).
