@@ -17,7 +17,8 @@ public sealed class ZipFoldersStep(IOptions<PathOptions> pathOptions, IOptions<U
             var fullFolderPath = Path.Combine(pathOptions.Value.BuildOutputPath, folder);
             request.Status = $"Zipping folder: {folder}";
             Console.WriteLine($"Zipping folder '{folder}' ({fullFolderPath})");
-            await ZipFile.CreateFromDirectoryAsync(fullFolderPath, workspace.CreateUploadZipFilePath(folder, request), ct);
+            await ZipFile.CreateFromDirectoryAsync(fullFolderPath, workspace.CreateUploadZipFilePath(folder, request),
+                CompressionLevel.Optimal, true, ct);
         }
     }
 }
